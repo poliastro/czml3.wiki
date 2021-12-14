@@ -10,7 +10,7 @@ $ git push --tags
 Upload to test PyPI:
 
 ```
-$ python -m build .
+$ python -m build
 $ twine upload dist/* --repository-url https://test.pypi.org/legacy/
 ```
 
